@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Cabrils,17.3,
+0,Resum dades: temperatura màxima avui,l'Aldea,17.1,
+0,Resum dades: temperatura màxima avui,Barcelona - el Raval,16.8,
+0,Resum dades: temperatura màxima avui,el Prat de Llobregat,16.7,
+0,Resum dades: temperatura màxima avui,Fogars de la Selva,16.6,
+0,Resum dades: temperatura màxima avui,Badalona - Museu,16.3,
+0,Resum dades: temperatura màxima avui,Girona,16.3,
+0,Resum dades: temperatura màxima avui,Palafrugell,16.2,
+0,Resum dades: temperatura màxima avui,Malgrat de Mar,16.1,
+0,Resum dades: temperatura màxima avui,Tarragona - Complex Educatiu,16.1,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-4.3,
+1,Resum dades: temperatura mínima avui,Guixers - Valls,-1.8,
+1,Resum dades: temperatura mínima avui,Sort,-1.6,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-1.5,
+1,Resum dades: temperatura mínima avui,Tírvia,-0.7,
+1,Resum dades: temperatura mínima avui,la Seu d'Urgell - Bellestar,-0.5,
+1,Resum dades: temperatura mínima avui,Puigcerdà,-0.5,
+1,Resum dades: temperatura mínima avui,Castellar de n'Hug - el Clot del Moro,0.5,
+1,Resum dades: temperatura mínima avui,Cantonigròs,1.2,
+1,Resum dades: temperatura mínima avui,Viladrau,1.5,
+2,Resum dades: velocitat i direcció del vent avui,Barcelona - Observatori Fabra,NO,52.2
+2,Resum dades: velocitat i direcció del vent avui,el Perelló,NO,50.4
+2,Resum dades: velocitat i direcció del vent avui,Miami Platja,O,42.8
+2,Resum dades: velocitat i direcció del vent avui,Riudecanyes,NO,42.5
+2,Resum dades: velocitat i direcció del vent avui,Port de Barcelona - Bocana Sud,NO,35.3
+2,Resum dades: velocitat i direcció del vent avui,PN dels Ports,O,34.6
+2,Resum dades: velocitat i direcció del vent avui,Terrassa,NO,34.6
+2,Resum dades: velocitat i direcció del vent avui,Font-rubí,NO,34.2
+2,Resum dades: velocitat i direcció del vent avui,Port de Barcelona - ZAL Prat,NO,33.8
+2,Resum dades: velocitat i direcció del vent avui,la Panadella,O,33.1
+3,Resum dades: precipitació avui,Montserrat - Sant Dimes,3.6,
+3,Resum dades: precipitació avui,Pujalt,0.6,
+3,Resum dades: precipitació avui,Pinós,0.4,
+3,Resum dades: precipitació avui,Ulldemolins,0.4,
+3,Resum dades: precipitació avui,Cervera,0.3,
+3,Resum dades: precipitació avui,Margalef,0.3,
+3,Resum dades: precipitació avui,Espolla,0.3,
+3,Resum dades: precipitació avui,Prades,0.3,
+3,Resum dades: precipitació avui,Portbou - coll dels Belitres,0.2,
+3,Resum dades: precipitació avui,Santa Coloma de Queralt,0.2,
