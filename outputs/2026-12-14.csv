@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Roses,19.9,
+0,Resum dades: temperatura màxima avui,Sant Pere Pescador,19.6,
+0,Resum dades: temperatura màxima avui,Castelló d'Empúries,19.6,
+0,Resum dades: temperatura màxima avui,Espolla,19.5,
+0,Resum dades: temperatura màxima avui,Cabanes,19.4,
+0,Resum dades: temperatura màxima avui,Cabrils,19.2,
+0,Resum dades: temperatura màxima avui,Palafrugell,19.2,
+0,Resum dades: temperatura màxima avui,Fogars de la Selva,18.9,
+0,Resum dades: temperatura màxima avui,Aldover,18.8,
+0,Resum dades: temperatura màxima avui,la Tallada d'Empordà,18.8,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-5.8,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-4.6,
+1,Resum dades: temperatura mínima avui,Guixers - Valls,-4.5,
+1,Resum dades: temperatura mínima avui,la Pobla de Segur,-3.0,
+1,Resum dades: temperatura mínima avui,Sant Pau de Segúries,-2.8,
+1,Resum dades: temperatura mínima avui,Guardiola de Berguedà,-2.7,
+1,Resum dades: temperatura mínima avui,la Vall d'en Bas,-2.5,
+1,Resum dades: temperatura mínima avui,Os de Balaguer - el Monestir d'Avellanes,-2.1,
+1,Resum dades: temperatura mínima avui,Vic,-2.1,
+1,Resum dades: temperatura mínima avui,Sant Martí de Riucorb,-1.8,
+2,Resum dades: velocitat i direcció del vent avui,Portbou - coll dels Belitres,N,74.5
+2,Resum dades: velocitat i direcció del vent avui,Miami Platja,O,52.9
+2,Resum dades: velocitat i direcció del vent avui,el Perelló,NO,51.8
+2,Resum dades: velocitat i direcció del vent avui,Riudecanyes,NO,51.5
+2,Resum dades: velocitat i direcció del vent avui,PN dels Ports,O,51.1
+2,Resum dades: velocitat i direcció del vent avui,Montsec d'Ares (1.571 m),NE,43.2
+2,Resum dades: velocitat i direcció del vent avui,Barcelona - Observatori Fabra,NO,40.3
+2,Resum dades: velocitat i direcció del vent avui,Das - Aeròdrom,NE,38.9
+2,Resum dades: velocitat i direcció del vent avui,Font-rubí,NO,38.5
+2,Resum dades: velocitat i direcció del vent avui,Roses,NO,37.8
+3,Resum dades: precipitació avui,Gimenells,0.4,
+3,Resum dades: precipitació avui,Maials,0.4,
+3,Resum dades: precipitació avui,Camarasa,0.4,
+3,Resum dades: precipitació avui,Santa Coloma de Queralt,0.3,
+3,Resum dades: precipitació avui,Os de Balaguer - el Monestir d'Avellanes,0.3,
+3,Resum dades: precipitació avui,Raimat,0.3,
+3,Resum dades: precipitació avui,Pinós,0.3,
+3,Resum dades: precipitació avui,Albesa,0.3,
+3,Resum dades: precipitació avui,Sant Martí de Riucorb,0.3,
+3,Resum dades: precipitació avui,Alcarràs,0.3,
