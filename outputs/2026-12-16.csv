@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Barcelona - el Raval,11.7,
+0,Resum dades: temperatura màxima avui,Portbou - coll dels Belitres,10.7,
+0,Resum dades: temperatura màxima avui,Mataró,10.6,
+0,Resum dades: temperatura màxima avui,Roses,10.1,
+0,Resum dades: temperatura màxima avui,Badalona - Museu,10.1,
+0,Resum dades: temperatura màxima avui,Barcelona - Observatori Fabra,9.9,
+0,Resum dades: temperatura màxima avui,Pantà de Darnius - Boadella,9.9,
+0,Resum dades: temperatura màxima avui,Cassà de la Selva,9.5,
+0,Resum dades: temperatura màxima avui,Banyoles,9.4,
+0,Resum dades: temperatura màxima avui,Barcelona - Zona Universitària,9.4,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-5.1,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-4.5,
+1,Resum dades: temperatura mínima avui,Prades,-3.8,
+1,Resum dades: temperatura mínima avui,Guixers - Valls,-3.7,
+1,Resum dades: temperatura mínima avui,Sort,-3.0,
+1,Resum dades: temperatura mínima avui,la Pobla de Segur,-2.7,
+1,Resum dades: temperatura mínima avui,Guardiola de Berguedà,-2.3,
+1,Resum dades: temperatura mínima avui,Oliana,-2.1,
+1,Resum dades: temperatura mínima avui,Tremp,-2.1,
+1,Resum dades: temperatura mínima avui,Organyà,-2.0,
+2,Resum dades: velocitat i direcció del vent avui,Puig Sesolles (1.666 m),SO,36.4
+2,Resum dades: velocitat i direcció del vent avui,Amposta,O,22.3
+2,Resum dades: velocitat i direcció del vent avui,Portbou - coll dels Belitres,S,21.2
+2,Resum dades: velocitat i direcció del vent avui,Barcelona - Observatori Fabra,SO,20.2
+2,Resum dades: velocitat i direcció del vent avui,el Perelló,NO,20.2
+2,Resum dades: velocitat i direcció del vent avui,el Prat de Llobregat,NO,19.1
+2,Resum dades: velocitat i direcció del vent avui,Port de Barcelona - Bocana Sud,NO,18.7
+2,Resum dades: velocitat i direcció del vent avui,Riudecanyes,NO,18.7
+2,Resum dades: velocitat i direcció del vent avui,Sant Pau de Segúries,SO,18.4
+2,Resum dades: velocitat i direcció del vent avui,Mataró,NO,18.4
+3,Resum dades: precipitació avui,Castellnou de Seana,0.1,
+3,Resum dades: precipitació avui,Vallirana,0.1,
+3,Resum dades: precipitació avui,Barcelona - Observatori Fabra,0.1,
+3,Resum dades: precipitació avui,Torredembarra,0.1,
+3,Resum dades: precipitació avui,Raimat,0.1,
+3,Resum dades: precipitació avui,Blancafort,0.1,
+3,Resum dades: precipitació avui,Maials,0.1,
+3,Resum dades: precipitació avui,Ulldemolins,0.1,
+3,Resum dades: precipitació avui,Tàrrega,0.0,
+3,Resum dades: precipitació avui,Cervera,0.0,
