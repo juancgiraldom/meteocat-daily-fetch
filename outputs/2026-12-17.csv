@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Castell d'Aro,15.7,
+0,Resum dades: temperatura màxima avui,Torroella de Montgrí,15.4,
+0,Resum dades: temperatura màxima avui,Palafrugell,15.4,
+0,Resum dades: temperatura màxima avui,Vilanova i la Geltrú,15.1,
+0,Resum dades: temperatura màxima avui,la Bisbal d'Empordà,15.0,
+0,Resum dades: temperatura màxima avui,les Cases d'Alcanar,14.7,
+0,Resum dades: temperatura màxima avui,Cunit,14.7,
+0,Resum dades: temperatura màxima avui,Sant Pere de Ribes - PN del Garraf,14.6,
+0,Resum dades: temperatura màxima avui,Cabrils,14.6,
+0,Resum dades: temperatura màxima avui,Badalona - Museu,14.6,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-7.2,
+1,Resum dades: temperatura mínima avui,Guixers - Valls,-4.2,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-3.9,
+1,Resum dades: temperatura mínima avui,Sort,-3.3,
+1,Resum dades: temperatura mínima avui,Puigcerdà,-3.3,
+1,Resum dades: temperatura mínima avui,Organyà,-3.0,
+1,Resum dades: temperatura mínima avui,Guardiola de Berguedà,-2.7,
+1,Resum dades: temperatura mínima avui,Castellar de n'Hug - el Clot del Moro,-2.5,
+1,Resum dades: temperatura mínima avui,la Pobla de Segur,-2.5,
+1,Resum dades: temperatura mínima avui,la Seu d'Urgell - Bellestar,-2.4,
+2,Resum dades: velocitat i direcció del vent avui,Portbou - coll dels Belitres,SO,67.7
+2,Resum dades: velocitat i direcció del vent avui,Puig Sesolles (1.666 m),SO,52.9
+2,Resum dades: velocitat i direcció del vent avui,Montsec d'Ares (1.571 m),S,48.2
+2,Resum dades: velocitat i direcció del vent avui,Ulldemolins,SE,45.0
+2,Resum dades: velocitat i direcció del vent avui,Sant Pau de Segúries,O,41.8
+2,Resum dades: velocitat i direcció del vent avui,Margalef,NE,32.0
+2,Resum dades: velocitat i direcció del vent avui,Molló - Fabert,S,31.0
+2,Resum dades: velocitat i direcció del vent avui,l'Espluga de Francolí,NE,29.9
+2,Resum dades: velocitat i direcció del vent avui,Alguaire,E,28.4
+2,Resum dades: velocitat i direcció del vent avui,Castellnou de Seana,E,27.4
+3,Resum dades: precipitació avui,Vinyols i els Arcs - Cambrils,7.5,
+3,Resum dades: precipitació avui,Tarragona - Complex Educatiu,6.8,
+3,Resum dades: precipitació avui,Nulles,5.8,
+3,Resum dades: precipitació avui,Tivissa,5.3,
+3,Resum dades: precipitació avui,Miami Platja,5.2,
+3,Resum dades: precipitació avui,el Masroig,5.1,
+3,Resum dades: precipitació avui,Riudecanyes,5.0,
+3,Resum dades: precipitació avui,Constantí,4.6,
+3,Resum dades: precipitació avui,Ascó,4.5,
+3,Resum dades: precipitació avui,Maials,3.8,
