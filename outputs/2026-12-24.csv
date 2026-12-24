@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Sant Pere Pescador,22.1,
+0,Resum dades: temperatura màxima avui,Cabanes,21.9,
+0,Resum dades: temperatura màxima avui,Navata,21.8,
+0,Resum dades: temperatura màxima avui,Roses,21.7,
+0,Resum dades: temperatura màxima avui,Castelló d'Empúries,21.7,
+0,Resum dades: temperatura màxima avui,la Tallada d'Empordà,21.5,
+0,Resum dades: temperatura màxima avui,Torroella de Montgrí,21.5,
+0,Resum dades: temperatura màxima avui,Espolla,21.5,
+0,Resum dades: temperatura màxima avui,Pantà de Darnius - Boadella,21.3,
+0,Resum dades: temperatura màxima avui,Palafrugell,20.9,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-3.9,
+1,Resum dades: temperatura mínima avui,Guixers - Valls,-3.5,
+1,Resum dades: temperatura mínima avui,Baldomar,-3.1,
+1,Resum dades: temperatura mínima avui,la Pobla de Segur,-3.0,
+1,Resum dades: temperatura mínima avui,Vic,-2.9,
+1,Resum dades: temperatura mínima avui,Tremp,-2.8,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-2.6,
+1,Resum dades: temperatura mínima avui,Vielha - Elipòrt,-2.6,
+1,Resum dades: temperatura mínima avui,Organyà,-2.4,
+1,Resum dades: temperatura mínima avui,Oliana,-2.4,
+2,Resum dades: velocitat i direcció del vent avui,Portbou - coll dels Belitres,N,104.4
+2,Resum dades: velocitat i direcció del vent avui,Puig Sesolles (1.666 m),N,81.4
+2,Resum dades: velocitat i direcció del vent avui,Molló - Fabert,N,70.2
+2,Resum dades: velocitat i direcció del vent avui,Pantà de Darnius - Boadella,NE,68.8
+2,Resum dades: velocitat i direcció del vent avui,Miami Platja,O,64.1
+2,Resum dades: velocitat i direcció del vent avui,Navata,N,59.4
+2,Resum dades: velocitat i direcció del vent avui,Roses,NO,56.9
+2,Resum dades: velocitat i direcció del vent avui,Barcelona - Observatori Fabra,NO,54.0
+2,Resum dades: velocitat i direcció del vent avui,Santuari de Queralt,NO,54.0
+2,Resum dades: velocitat i direcció del vent avui,Riudecanyes,NO,52.9
+3,Resum dades: precipitació avui,Vacarisses,0.2,
+3,Resum dades: precipitació avui,la Granadella,0.2,
+3,Resum dades: precipitació avui,Oliana,0.2,
+3,Resum dades: precipitació avui,Oliola,0.2,
+3,Resum dades: precipitació avui,Girona,0.2,
+3,Resum dades: precipitació avui,Castellnou de Seana,0.1,
+3,Resum dades: precipitació avui,Cassà de la Selva,0.1,
+3,Resum dades: precipitació avui,el Poal,0.1,
+3,Resum dades: precipitació avui,Pantà de Riba-roja,0.1,
+3,Resum dades: precipitació avui,Pinós,0.1,
