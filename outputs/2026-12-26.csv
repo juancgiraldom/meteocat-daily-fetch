@@ -1,0 +1,41 @@
+table_index,caption,col1,col2,col3
+0,Resum dades: temperatura màxima avui,Roses,25.2,
+0,Resum dades: temperatura màxima avui,Castell d'Aro,24.0,
+0,Resum dades: temperatura màxima avui,Castelló d'Empúries,24.0,
+0,Resum dades: temperatura màxima avui,Sant Pere Pescador,23.9,
+0,Resum dades: temperatura màxima avui,Torroella de Montgrí,23.9,
+0,Resum dades: temperatura màxima avui,Cabanes,23.7,
+0,Resum dades: temperatura màxima avui,Espolla,23.0,
+0,Resum dades: temperatura màxima avui,Portbou - coll dels Belitres,22.3,
+0,Resum dades: temperatura màxima avui,el Montmell,22.2,
+0,Resum dades: temperatura màxima avui,Palafrugell,22.2,
+1,Resum dades: temperatura mínima avui,Das - Aeròdrom,-3.4,
+1,Resum dades: temperatura mínima avui,Anglesola - Tornabous,-3.2,
+1,Resum dades: temperatura mínima avui,el Pont de Suert,-2.8,
+1,Resum dades: temperatura mínima avui,Vallfogona de Balaguer,-2.6,
+1,Resum dades: temperatura mínima avui,les Borges Blanques,-2.6,
+1,Resum dades: temperatura mínima avui,Alfarràs,-2.3,
+1,Resum dades: temperatura mínima avui,Golmés,-2.1,
+1,Resum dades: temperatura mínima avui,la Pobla de Segur,-2.1,
+1,Resum dades: temperatura mínima avui,Castellnou de Seana,-2.0,
+1,Resum dades: temperatura mínima avui,Raimat,-2.0,
+2,Resum dades: velocitat i direcció del vent avui,Portbou - coll dels Belitres,N,103.7
+2,Resum dades: velocitat i direcció del vent avui,Miami Platja,O,69.8
+2,Resum dades: velocitat i direcció del vent avui,Puig Sesolles (1.666 m),N,64.4
+2,Resum dades: velocitat i direcció del vent avui,Roses,NO,60.1
+2,Resum dades: velocitat i direcció del vent avui,Riudecanyes,NO,59.4
+2,Resum dades: velocitat i direcció del vent avui,el Perelló,NO,59.0
+2,Resum dades: velocitat i direcció del vent avui,Molló - Fabert,N,51.5
+2,Resum dades: velocitat i direcció del vent avui,Barcelona - Observatori Fabra,NO,47.9
+2,Resum dades: velocitat i direcció del vent avui,Castell d'Aro,N,46.1
+2,Resum dades: velocitat i direcció del vent avui,Organyà,N,45.0
+3,Resum dades: precipitació avui,Torres de Segre,0.4,
+3,Resum dades: precipitació avui,Oliola,0.3,
+3,Resum dades: precipitació avui,Baldomar,0.3,
+3,Resum dades: precipitació avui,Vacarisses,0.2,
+3,Resum dades: precipitació avui,el Poal,0.2,
+3,Resum dades: precipitació avui,Gimenells,0.2,
+3,Resum dades: precipitació avui,Vilanova de Segrià,0.2,
+3,Resum dades: precipitació avui,Alguaire,0.2,
+3,Resum dades: precipitació avui,Mollerussa,0.2,
+3,Resum dades: precipitació avui,els Alamús,0.2,
